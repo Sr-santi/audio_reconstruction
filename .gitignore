@@ -1,0 +1,27 @@
+# uv / Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & outputs (keep structure with .gitkeep)
+data/*
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+outputs/
+checkpoints/
+wandb/
+
+# OS / editor
+.DS_Store
+*.swp
+
+
